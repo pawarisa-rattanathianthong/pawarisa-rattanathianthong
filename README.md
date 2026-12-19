@@ -41,20 +41,34 @@ positions and internship opportunities.
 - YOLO
 - NumPy & Pandas
 
-### Development Tools
+## Development Tools
+
+### Development & Version Control
+- Visual Studio Code
 - Git & GitHub
-- VS Code
+- Code::Blocks
+
+### AI & Data Science
 - Google Colab
 - Jupyter Notebook
+- Anaconda
+- RStudio
+
+### Web & Application Frameworks
 - Flask
 - Streamlit
-- Figma
+- Flutter
+
+### API Testing
 - Postman
-- Cisco packet trecer
-- SOAP UI
-- R studio
-- Codebloks
-- Kali
+- SoapUI
+
+### Network & Cybersecurity
+- Cisco Packet Tracer
+- Kali Linux
+
+### UI/UX Design
+- Figma
 
 ## Selected Projects
 
