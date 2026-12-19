@@ -49,6 +49,12 @@ positions and internship opportunities.
 - Flask
 - Streamlit
 - Figma
+- Postman
+- Cisco packet trecer
+- SOAP UI
+- R studio
+- Codebloks
+- Kali
 
 ## Selected Projects
 
