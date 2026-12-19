@@ -89,3 +89,4 @@ positions and internship opportunities.
 - Machine Learning Engineering
 - Computer Vision Engineering
 - AI Research and Development
+- UI/UX designer
