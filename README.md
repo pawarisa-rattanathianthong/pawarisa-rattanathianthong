@@ -80,6 +80,8 @@ positions and internship opportunities.
 - Docker
 - React
 - AI Application Development
+- PHP
+- Node.js
 
 ## Career Interests
 
