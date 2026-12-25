@@ -59,7 +59,7 @@ I develop AI-powered prototypes using machine learning, deep learning, computer 
 
 ## Currently Learning
 
-Advanced Python · Docker · React · AI Application Development
+Advanced Python · Docker · React · AI Application Development · n8n 
 
 ## Career Interests
 
