@@ -20,54 +20,22 @@ Faculty of Science, Silpakorn University, Thailand
 - Coursework completed
 - Degree approval expected in 2027
 
+---
+
 ## Technical Skills
 
-### Programming Languages
-- Python, JavaScript, Dart, HTML/CSS
-
-### Artificial Intelligence & Machine Learning
-- TensorFlow, Keras, scikit-learn
-- CNN, ANN, Transfer Learning, Fine-tuning
-- Decision Tree, Random Forest, SVM, KNN
-- Logistic Regression
-- Model Training and Evaluation
-
-### Computer Vision
-- OpenCV, MediaPipe Pose, YOLOv8
-- Image Processing
-- Image Classification
-- Image Segmentation
-- Human Pose Estimation
-
-### Data Analysis & Preprocessing
-- NumPy, Pandas, Matplotlib
-- PCA, SMOTE, Feature Selection
-- Data Augmentation
-- Data Visualization
-
-### Application Development
-- Flask, Streamlit, Flutter
-- REST API, JSON
-
-### Generative AI
-- Prompt Engineering
-- AWS PartyRock
-
-### Development Tools
-- Git, GitHub
-- Visual Studio Code
-- Google Colab, Jupyter Notebook, Anaconda
-
-### UI/UX Design
-- Figma
-- Wireframing
-- Interactive Prototyping
-
-### Foundational Knowledge
-- Java, C, Go, SQL, MySQL
-- FastAPI, PyTorch, Firebase
-- Postman, Linux
-- Microsoft Power Platform
+| Category | Technologies |
+|---|---|
+| Programming | Python, JavaScript, Dart, HTML/CSS |
+| AI & Machine Learning | TensorFlow, Keras, scikit-learn, CNN, ANN, Transfer Learning, Fine-tuning |
+| ML Algorithms | Decision Tree, Random Forest, SVM, KNN, Logistic Regression |
+| Computer Vision | OpenCV, MediaPipe Pose, YOLOv8, Image Processing, Image Classification, Image Segmentation, Human Pose Estimation |
+| Data Analysis | NumPy, Pandas, Matplotlib, PCA, SMOTE, Feature Selection, Data Augmentation, Data Visualization |
+| Development | Flask, Streamlit, Flutter, REST API, JSON |
+| Generative AI | Prompt Engineering, AWS PartyRock |
+| Tools | Git, GitHub, VS Code, Google Colab, Jupyter Notebook, Anaconda |
+| UI/UX | Figma, Wireframing, Interactive Prototyping |
+| Foundational Knowledge | Java, C, Go, SQL, MySQL, FastAPI, PyTorch, Firebase, Postman, Linux, Microsoft Power Platform |
 
 ---
 
@@ -87,7 +55,14 @@ Developed an on-device AI prototype for monitoring bedridden patient repositioni
 
 **Technologies:** Python, OpenCV, MediaPipe, scikit-learn, Flask, NumPy, Pandas
 
-[GitHub Repository](https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring)
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring/raw/main/docs/images/dashboard.jpeg" width="48%" alt="Monitoring Dashboard">
+  <img src="https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring/raw/main/docs/images/posture_timeline.jpeg" width="48%" alt="Posture Timeline">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring) | [Watch Demo Video](https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring/blob/main/docs/demo/bedridden-monitoring-demo.mp4) | [System Architecture](https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring/blob/main/docs/architecture.md)
+
+---
 
 ### 2. AnimalVision AI
 
@@ -106,7 +81,14 @@ Developed an animal image classification application and compared pretrained dee
 
 **Technologies:** Python, TensorFlow, Keras, MobileNetV2, EfficientNetB0, Streamlit
 
-[GitHub Repository](https://github.com/pawarisa-rattanathianthong/AnimalVision-AI)
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/AnimalVision-AI/raw/main/screenshots/home.webp" width="48%" alt="Home Page">
+  <img src="https://github.com/pawarisa-rattanathianthong/AnimalVision-AI/raw/main/screenshots/prediction.webp" width="48%" alt="Prediction Result">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/AnimalVision-AI) | [Live Demo](https://animalvision-ai-pawarisa.streamlit.app/)
+
+---
 
 ### 3. Banana Ripeness Classification
 
@@ -122,7 +104,14 @@ Developed and evaluated machine learning and deep learning approaches for classi
 
 **Technologies:** Python, TensorFlow, Keras, OpenCV, scikit-learn, Streamlit
 
-[GitHub Repository](https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI)
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI/raw/main/screenshots/home.webp" width="48%" alt="Home Page">
+  <img src="https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI/raw/main/screenshots/prediction.webp" width="48%" alt="Prediction Result">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI) | [Live Demo](https://bananaripeness-ai.streamlit.app/)
+
+---
 
 ### 4. Credit Card Fraud Prediction using AI
 
@@ -139,7 +128,13 @@ Applied machine learning techniques to detect fraudulent credit card transaction
 
 **Technologies:** Python, scikit-learn, NumPy, Pandas, Matplotlib, PCA, SMOTE
 
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/Credit_card_fraud_detection/raw/main/awards/AUCC_Award-Cetificate.png" width="65%" alt="AUCC 2025 Good Award">
+</p>
+
 [GitHub Repository](https://github.com/pawarisa-rattanathianthong/Credit_card_fraud_detection)
+
+---
 
 ### 5. AI Image Color Grading
 
@@ -154,7 +149,14 @@ Developed an AI-assisted image enhancement approach using object segmentation an
 
 **Technologies:** Python, OpenCV, YOLOv8, RawPy, Pillow, NumPy
 
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/AI-Image-Color-Grading/raw/main/results/before-after.png" width="70%" alt="Before and After Color Grading">
+  <img src="https://github.com/pawarisa-rattanathianthong/AI-Image-Color-Grading/raw/main/results/dog-before-after.png" width="70%" alt="Dog Color Grading Results">
+</p>
+
 [GitHub Repository](https://github.com/pawarisa-rattanathianthong/AI-Image-Color-Grading)
+
+---
 
 ### 6. Cat App — AWS PartyRock
 
@@ -169,7 +171,14 @@ Developed a generative AI application prototype to help users understand cat beh
 
 **Technologies:** AWS PartyRock, Generative AI, Prompt Engineering
 
-[GitHub Repository](https://github.com/pawarisa-rattanathianthong/Cat-App-PartyRock)
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/Cat-App-PartyRock/raw/main/docs/images/homepage.webp" width="48%" alt="Cat App Homepage">
+  <img src="https://github.com/pawarisa-rattanathianthong/Cat-App-PartyRock/raw/main/docs/images/educational-content.webp" width="48%" alt="Educational Content">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/Cat-App-PartyRock) | [Live Application](https://partyrock.aws/u/pawa/_6O_BIbLY/Cat_app/snapshot/U_pYp8I97) | [Watch Demo Video](https://github.com/pawarisa-rattanathianthong/Cat-App-PartyRock/blob/main/docs/demo/cat-app-demo.mp4)
+
+---
 
 ### 7. TogetherWithYou
 
@@ -184,6 +193,16 @@ Developed a mobile application designed to support emotional well-being through 
 
 **Technologies:** Flutter, Dart, Dio, REST API, JSON
 
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/TogetherWithYou/raw/main/screenshots/welcome.png" width="31%" alt="Welcome Page">
+  <img src="https://github.com/pawarisa-rattanathianthong/TogetherWithYou/raw/main/screenshots/random_image.png" width="31%" alt="Random Image Feature">
+  <img src="https://github.com/pawarisa-rattanathianthong/TogetherWithYou/raw/main/screenshots/cartoon_api.png" width="31%" alt="Cartoon API">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/TogetherWithYou) | [Watch Demo Video](https://www.youtube.com/watch?v=lrFh9_pnJMg)
+
+---
+
 ### 8. Finaliscalling (D-line.exe)
 
 **Human-Computer Interaction | UI/UX Design**
@@ -196,6 +215,12 @@ Designed an interactive prototype for managing academic tasks, deadlines, and st
 
 **Technologies:** Figma, UI/UX Design, Wireframing, Prototyping
 
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/wireframe-overview.png" width="65%" alt="Figma Wireframe Overview">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX) | [Interactive Figma Prototype](https://www.figma.com/proto/dCmGUmhHYaFmItFcnqyQPs/Due-Track---UX-UI-Portfolio?node-id=0-1&t=2QwwCqQLeoLqNT5u-1)
+
 ---
 
 ## Research & Achievements
@@ -203,6 +228,7 @@ Designed an interactive prototype for managing academic tasks, deadlines, and st
 ### AUCC 2025
 - Good Award — Oral Research Presentation
 - Research: Credit Card Fraud Prediction using AI
+- [View Award Certificate](https://github.com/pawarisa-rattanathianthong/Credit_card_fraud_detection/blob/main/awards/AUCC_Award-Cetificate.png)
 
 ### NSC 2026
 - Team Leader
@@ -233,6 +259,56 @@ Completed 17 Microsoft Learn modules.
 | Microsoft Dataverse | 3 |
 | Power Platform | 1 |
 | **Total** | **17** |
+
+[View All Achievements](certificates/microsoft-learn-achievements.pdf)
+
+[View Individual Certificates](certificates/microsoft-learn)
+
+<details>
+<summary>View Microsoft Learn Modules (17)</summary>
+
+#### Generative AI & AI Builder
+
+- [Create effective prompts for generative AI](certificates/microsoft-learn/create-effective-prompts-for-generative-ai-training-tools.pdf)
+- [Design AI-powered business solutions with Microsoft Power Platform](certificates/microsoft-learn/design-ai-powered-business-solutions-with-microsoft-power-platform.pdf)
+- [Create AI Builder prompts using your own Dataverse data](certificates/microsoft-learn/create-ai-builder-prompts-using-your-own-dataverse-data.pdf)
+
+#### Power Automate
+
+- [Get started with Power Automate](certificates/microsoft-learn/get-started-with-power-automate.pdf)
+- [Build approval flows with Power Automate](certificates/microsoft-learn/build-approval-flows-with-power-automate.pdf)
+- [Use Dataverse triggers and actions in Power Automate](certificates/microsoft-learn/use-dataverse-triggers-and-actions-in-power-automate.pdf)
+
+#### Power Apps
+
+- [Get started with Power Apps canvas apps](certificates/microsoft-learn/get-started-with-power-apps-canvas-apps.pdf)
+- [Customize a canvas app in Power Apps](certificates/microsoft-learn/customize-a-canvas-app-in-power-apps.pdf)
+- [Publish, share, and maintain a canvas app](certificates/microsoft-learn/publish-share-and-maintain-a-canvas-app.pdf)
+- [Get started with model-driven apps in Power Apps](certificates/microsoft-learn/get-started-with-model-driven-apps-in-power-apps.pdf)
+- [Configure forms, charts, and dashboards in model-driven apps](certificates/microsoft-learn/configure-forms-charts-and-dashboards-in-model-driven-apps.pdf)
+
+#### Power Pages
+
+- [Core components of Power Pages](certificates/microsoft-learn/core-components-of-power-pages.pdf)
+- [Explore Power Pages design studio](certificates/microsoft-learn/explore-power-pages-design-studio.pdf)
+
+#### Microsoft Dataverse
+
+- [Create tables in Dataverse](certificates/microsoft-learn/create-tables-in-dataverse.pdf)
+- [Create and manage columns within a table in Dataverse](certificates/microsoft-learn/create-and-manage-columns-within-a-table-in-dataverse.pdf)
+- [Get started with security roles in Dataverse](certificates/microsoft-learn/get-started-with-security-roles-in-dataverse.pdf)
+
+#### Power Platform
+
+- [Turn business ideas into Power Platform solutions with plans](certificates/microsoft-learn/turn-business-ideas-into-power-platform-solutions-with-plans.pdf)
+
+</details>
+
+#### Online Achievement Verification
+
+- [Create effective prompts for generative AI](https://learn.microsoft.com/en-us/users/pawarisarattanathianthong-1823/achievements/print/p6n2a5y4)
+- [Design AI-powered business solutions with Microsoft Power Platform](https://learn.microsoft.com/en-us/users/pawarisarattanathianthong-1823/achievements/print/jhapm9rt)
+- [Get started with Power Automate](https://learn.microsoft.com/en-us/users/pawarisarattanathianthong-1823/achievements/print/jhapm37t)
 
 ### AWS Academy
 - Generative AI Foundations — Introductory Training
@@ -297,6 +373,7 @@ Completed 17 Microsoft Learn modules.
 - Docker
 - React
 - AI Application Development
+- n8n
 
 ## Career Interests
 
