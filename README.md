@@ -16,7 +16,7 @@ I am an AUCC 2025 research presentation award recipient and NSC 2026 project tea
 **Bachelor of Science in Computer Science**  
 Faculty of Science, Silpakorn University, Thailand
 
-- GPA: 2.61/4.00
+- GPA: 2.61
 - Coursework completed
 - Degree approval expected in 2027
 
