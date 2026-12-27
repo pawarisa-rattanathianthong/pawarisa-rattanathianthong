@@ -203,25 +203,45 @@ Developed a mobile application designed to support emotional well-being through 
 
 ---
 
-### 8. Finaliscalling (D-line.exe)
+### 8. Due Track — UI/UX Design (Finaliscalling / D-line.exe)
 
-**Human-Computer Interaction | UI/UX Design**
+**Human-Computer Interaction | Team Project | Individual Contribution: Achievement & Dashboard**
 
-Designed an interactive prototype for managing academic tasks, deadlines, and student progress.
+Designed a high-fidelity interactive Figma mobile prototype for managing academic tasks, deadlines, and student progress.
 
-- Designed dashboard and achievement interfaces.
-- Created task progress and ranking visualizations.
-- Developed wireframes, user flows, and interactive prototypes.
+My responsibilities included:
 
-**Technologies:** Figma, UI/UX Design, Wireframing, Prototyping
+- Dashboard with task summaries, progress bars, and deadline indicators.
+- Task views organized by status: all tasks, upcoming, completed, and overdue.
+- Achievement points, rank badges, and friends leaderboard interfaces.
+- Interactive friends and invitation flows.
+
+**Technologies:** Figma, UI/UX Design, Wireframing, Interactive Prototyping
+
+#### High-Fidelity Prototype — My Contribution
 
 <p align="center">
-  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/wireframe-overview.png" width="65%" alt="Figma Wireframe Overview">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/home-mockup.png" width="30%" alt="Dashboard mobile mockup">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/task-status.png" width="30%" alt="Task status">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/achievement.png" width="30%" alt="Achievement and points">
 </p>
 
-[GitHub Repository](https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX) | [Interactive Figma Prototype](https://www.figma.com/proto/dCmGUmhHYaFmItFcnqyQPs/Due-Track---UX-UI-Portfolio?node-id=0-1&t=2QwwCqQLeoLqNT5u-1)
+<details>
+<summary>More prototype screens and original wireframes</summary>
 
----
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/dashboard.png" width="30%" alt="Dashboard">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/rank.png" width="30%" alt="Rank badges">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/friends-leaderboard.png" width="30%" alt="Friends leaderboard">
+</p>
+
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX/raw/main/screenshots/wireframe-overview.png" width="65%" alt="Original wireframe overview">
+</p>
+
+</details>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/HCI-Task-Management-UIUX) | [Interactive Figma Prototype](https://www.figma.com/proto/dCmGUmhHYaFmItFcnqyQPs/Due-Track---UX-UI-Portfolio?node-id=0-1&t=2QwwCqQLeoLqNT5u-1)
 
 ## Research & Achievements
 
