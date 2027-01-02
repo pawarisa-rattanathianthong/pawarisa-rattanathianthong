@@ -1,24 +1,24 @@
+# Hi, I'm Pawarisa Rattanathianthong
 
-# Hi, I'm Pawarisa Rattanathianthong 👋
-
-Aspiring AI/ML Engineer | Computer Vision | Python
+Computer Science Graduate | AI, Machine Learning & Computer Vision
 
 ## About Me
 
-I have completed my Computer Science coursework at Silpakorn University, with degree approval expected in 2027.
+I am a Computer Science graduate from Silpakorn University, Thailand.
 
-I have hands-on experience in Python, Machine Learning, Deep Learning, Computer Vision, and AI application development through academic and research projects.
+I have experience with Python, machine learning, deep learning, and computer vision through university projects and research.
 
-I am an AUCC 2025 research presentation award recipient and NSC 2026 project team leader, currently seeking a Junior AI Engineer or Machine Learning Engineer position.
+I received a Good Award for my team's research at AUCC 2025 and was a team leader for NSC 2026. I am looking for a full-time Junior AI Engineer or Machine Learning Engineer role.
+
+**Available for full-time work from 16 January 2027.**
 
 ## Education
 
 **Bachelor of Science in Computer Science**  
 Faculty of Science, Silpakorn University, Thailand
 
-- GPA: 2.61
-- Coursework completed
-- Degree approval expected in 2027
+- GPA: 2.61/4.00
+- Study period: 2021–2026
 
 ---
 
@@ -27,7 +27,7 @@ Faculty of Science, Silpakorn University, Thailand
 | Category | Technologies |
 |---|---|
 | Programming | Python, JavaScript, Dart, HTML/CSS |
-| AI & Machine Learning | TensorFlow, Keras, scikit-learn, CNN, ANN, Transfer Learning, Fine-tuning |
+| AI & Machine Learning | TensorFlow, scikit-learn, CNN, ANN, Transfer Learning, Fine-tuning |
 | ML Algorithms | Decision Tree, Random Forest, SVM, KNN, Logistic Regression |
 | Computer Vision | OpenCV, MediaPipe Pose, YOLOv8, Image Processing, Image Classification, Image Segmentation, Human Pose Estimation |
 | Data Analysis | NumPy, Pandas, Matplotlib, PCA, SMOTE, Feature Selection, Data Augmentation, Data Visualization |
@@ -35,7 +35,7 @@ Faculty of Science, Silpakorn University, Thailand
 | Generative AI | Prompt Engineering, AWS PartyRock |
 | Tools | Git, GitHub, VS Code, Google Colab, Jupyter Notebook, Anaconda |
 | UI/UX | Figma, Wireframing, Interactive Prototyping |
-| Foundational Knowledge | Java, C, Go, SQL, MySQL, FastAPI, PyTorch, Firebase, Postman, Linux, Microsoft Power Platform |
+| Basic Knowledge | Java, C, Go, SQL, MySQL, FastAPI, Keras, PyTorch, Firebase, Postman, Linux, Microsoft Power Platform |
 
 ---
 
@@ -45,13 +45,14 @@ Faculty of Science, Silpakorn University, Thailand
 
 **Capstone Project | NSC 2026 | Team Leader**
 
-Developed an on-device AI prototype for monitoring bedridden patient repositioning using human pose estimation and computer vision.
+Built an on-device AI prototype to track posture changes in bedridden patients using human pose estimation and computer vision. The prototype was tested with healthy volunteers.
 
-- Classified three lying postures: supine, left-side, and right-side.
-- Extracted 33 body landmarks using MediaPipe Pose.
-- Evaluated 130 model configurations across 10 dataset variants.
+- Classified three lying positions: supine (lying on the back), left side, and right side.
+- Used MediaPipe Pose to extract 33 body landmarks.
+- Trained and tested 130 model configurations across 10 datasets.
 - Compared Decision Tree, Random Forest, SVM, and ANN models.
-- Developed a Flask-based monitoring interface with repositioning history and prototype alerts.
+- Built a Flask monitoring page to show posture history and send prototype alerts.
+- Designed the prototype for a two-hour repositioning reminder; the demo uses a shorter alert interval.
 
 **Technologies:** Python, OpenCV, MediaPipe, scikit-learn, Flask, NumPy, Pandas
 
@@ -66,16 +67,16 @@ Developed an on-device AI prototype for monitoring bedridden patient repositioni
 
 ### 2. AnimalVision AI
 
-**Deep Learning Research | AUCC 2027 | First Author**
+**Deep Learning Research | AUCC 2027 Submission | First Author**
 
-Developed an animal image classification application and compared pretrained deep learning models under limited-data conditions.
+Built an app to classify animal images and compared pretrained deep learning models using limited data.
 
 - Used 5,400 images across 90 animal classes.
 - Compared MobileNetV2 and EfficientNetB0.
-- Improved MobileNetV2 test accuracy from 78.15% to 85.56% through fine-tuning and data augmentation.
+- Improved MobileNetV2 test accuracy from 78.15% to 85.56% using fine-tuning and data augmentation.
 - EfficientNetB0 achieved 90.37% test accuracy.
-- Analyzed classification performance and model file size.
-- Developed an interactive Streamlit demonstration application.
+- Compared model performance and file sizes.
+- Built an interactive demo using Streamlit.
 
 **Research Status:** Submitted to AUCC 2027, pending review.
 
@@ -90,39 +91,16 @@ Developed an animal image classification application and compared pretrained dee
 
 ---
 
-### 3. Banana Ripeness Classification
-
-**Deep Learning | Team Project**
-
-Developed and evaluated machine learning and deep learning approaches for classifying banana ripeness.
-
-- Used a dataset of 13,478 images across four ripeness categories.
-- Compared CNN, ResNet50, SVM, and KNN.
-- Applied image preprocessing and feature extraction.
-- Team experiments achieved 98.40% test accuracy with ResNet50 and 98.04% with the tuned CNN.
-- Analyzed model performance and complexity.
-
-**Technologies:** Python, TensorFlow, Keras, OpenCV, scikit-learn, Streamlit
-
-<p align="center">
-  <img src="https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI/raw/main/screenshots/home.webp" width="48%" alt="Home Page">
-  <img src="https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI/raw/main/screenshots/prediction.webp" width="48%" alt="Prediction Result">
-</p>
-
-[GitHub Repository](https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI) | [Live Demo](https://bananaripeness-ai.streamlit.app/)
-
----
-
-### 4. Credit Card Fraud Prediction using AI
+### 3. Credit Card Fraud Prediction using AI
 
 **Machine Learning Research | AUCC 2025 | Team Project**
 
-Applied machine learning techniques to detect fraudulent credit card transactions in imbalanced datasets.
+Used machine learning to detect credit card fraud in imbalanced data.
 
-- Performed data preprocessing and exploratory data analysis.
-- Applied PCA, SMOTE, and feature selection.
-- Compared multiple machine learning classifiers.
-- Evaluated classification performance.
+- Prepared and explored the data.
+- Used PCA, SMOTE, and feature selection.
+- Compared different machine learning models.
+- Tested model performance.
 
 **Achievement:** Good Award for Oral Research Presentation at AUCC 2025.
 
@@ -136,16 +114,39 @@ Applied machine learning techniques to detect fraudulent credit card transaction
 
 ---
 
+### 4. Banana Ripeness Classification
+
+**Deep Learning | Team Project**
+
+Worked in a team to build and test models that classify banana ripeness.
+
+- Used 13,478 images from four ripeness classes.
+- Compared CNN, ResNet50, SVM, and KNN.
+- Prepared images and extracted features for model training.
+- Our team reached 98.40% test accuracy with ResNet50 and 98.04% with the tuned CNN.
+- Compared model performance and complexity.
+
+**Technologies:** Python, TensorFlow, Keras, OpenCV, scikit-learn, Streamlit
+
+<p align="center">
+  <img src="https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI/raw/main/screenshots/home.webp" width="48%" alt="Home Page">
+  <img src="https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI/raw/main/screenshots/prediction.webp" width="48%" alt="Prediction Result">
+</p>
+
+[GitHub Repository](https://github.com/pawarisa-rattanathianthong/BananaRipeness_AI) | [Live Demo](https://bananaripeness-ai.streamlit.app/)
+
+---
+
 ### 5. AI Image Color Grading
 
 **Computer Vision | Image Processing | Team Project**
 
-Developed an AI-assisted image enhancement approach using object segmentation and image processing.
+Built an AI tool to adjust image colors using object segmentation and image processing.
 
 - Processed RAW image files.
-- Applied YOLOv8 segmentation to separate subjects from backgrounds.
-- Implemented color adjustments and image enhancement.
-- Applied mask processing and image compositing.
+- Used YOLOv8 segmentation to separate subjects from backgrounds.
+- Adjusted colors and improved images.
+- Processed masks and combined image layers.
 
 **Technologies:** Python, OpenCV, YOLOv8, RawPy, Pillow, NumPy
 
@@ -162,12 +163,12 @@ Developed an AI-assisted image enhancement approach using object segmentation an
 
 **Generative AI | AWS PartyRock Challenge 2026**
 
-Developed a generative AI application prototype to help users understand cat behavior and access educational information.
+Built a generative AI prototype to help users learn about cat behavior.
 
-- Applied prompt engineering and contextual instructions.
-- Designed interactive AI-powered learning features.
-- Supported multilingual content generation.
-- Structured AI-generated responses for usability.
+- Wrote and tested prompts with context and instructions.
+- Designed interactive AI learning features.
+- Supported content generation in multiple languages.
+- Organized AI responses to make them easier to read.
 
 **Technologies:** AWS PartyRock, Generative AI, Prompt Engineering
 
@@ -184,12 +185,12 @@ Developed a generative AI application prototype to help users understand cat beh
 
 **Mobile Application Development**
 
-Developed a mobile application designed to support emotional well-being through uplifting content and entertainment discovery.
+Built a mobile app that shares uplifting content and helps users find entertainment.
 
-- Developed mobile application interfaces using Flutter.
-- Implemented randomized uplifting image content.
-- Integrated external REST APIs using Dio.
-- Applied JSON parsing, navigation, loading states, and error handling.
+- Built mobile app screens using Flutter.
+- Added a feature to show random uplifting images.
+- Connected external REST APIs using Dio.
+- Handled JSON data, navigation, loading states, and errors.
 
 **Technologies:** Flutter, Dart, Dio, REST API, JSON
 
@@ -207,14 +208,14 @@ Developed a mobile application designed to support emotional well-being through 
 
 **Human-Computer Interaction | Team Project | Individual Contribution: Achievement & Dashboard**
 
-Designed a high-fidelity interactive Figma mobile prototype for managing academic tasks, deadlines, and student progress.
+Designed an interactive Figma mobile prototype to help students manage tasks, deadlines, and progress.
 
 My responsibilities included:
 
 - Dashboard with task summaries, progress bars, and deadline indicators.
-- Task views organized by status: all tasks, upcoming, completed, and overdue.
-- Achievement points, rank badges, and friends leaderboard interfaces.
-- Interactive friends and invitation flows.
+- Task views for all, upcoming, completed, and overdue tasks.
+- Achievement points, rank badges, and a friends leaderboard.
+- Interactive screens for friends and invitations.
 
 **Technologies:** Figma, UI/UX Design, Wireframing, Interactive Prototyping
 
@@ -344,31 +345,30 @@ Completed 17 Microsoft Learn modules.
 ### Computer Lab Assistant — Silpakorn University
 **July – October 2026**
 
-- Assisted students in the Foundation of Computer and Informatics course.
-- Provided guidance on introductory computer applications.
-- Assisted with assignment grading and score recording.
+- Helped students use basic computer applications during the Foundation of Computer and Informatics lab sessions.
+- Helped grade assignments and record scores.
 
 ### Part-time Crew Member — Dairy Queen
-**2025 – Present**
+**October 2025 – Present**
 
-- Provided customer service and managed customer orders.
-- Worked collaboratively with team members.
+- Served customers and handled orders.
+- Worked with team members during shifts.
 
 ### Data Entry Staff — W.P. Publishing
 **2023**
 
-- Recorded and verified book order information.
+- Entered and checked book order information.
 
 ### Kitchen Crew Member — The Pizza Company
 **2022**
 
-- Assisted with food preparation and daily kitchen operations.
+- Helped prepare food and supported daily kitchen tasks.
 
 ### Product Promoter
 **2020 – 2021**
 
-- Introduced food and beverage products to customers.
-- Developed communication and customer service skills.
+- Introduced food and drink products to customers.
+- Improved communication and customer service skills.
 
 ---
 
@@ -387,9 +387,9 @@ Completed 17 Microsoft Learn modules.
 - Thai — Native
 - English — Intermediate (Self-assessed)
 
-## Learning & Development Goals
+## Learning Goals
 
-- Advanced Python
+- Python (improving my skills)
 - Docker
 - React
 - AI Application Development
@@ -411,4 +411,4 @@ Completed 17 Microsoft Learn modules.
 
 ---
 
-Open to entry-level AI and Machine Learning engineering opportunities.
+Open to full-time entry-level AI and machine learning roles.
